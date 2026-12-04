@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "https://www.aenverde.es/?p=119000",
+   "titulo": "Jornada de agricultura regenerativa para mujeres agricultoras en el CIT COEX",
+   "fecha": "2026-12-04T08:22:42+00:00",
+   "enlace": "https://www.aenverde.es/jornada-de-agricultura-regenerativa-para-mujeres-agricultoras-en-el-cit-coex/?utm_source=rss&utm_medium=rss&utm_campaign=jornada-de-agricultura-regenerativa-para-mujeres-agricultoras-en-el-cit-coex",
+   "imagen": "imagenes/119000.jpg",
+   "descripcion": "AMCAE-Andalucía ha organizado para el próximo jueves, 17 de diciembre, una jornada técnica y participativa sobre ‘Agricultura Regenerativa, Innovación, Transformación Digital y Mujer‘, dirigida especialmente a las socias y mujeres agricultoras de las cooperativas y empresas asociadas. El encuentro tendrá lugar en las instalaciones de CIT COEX, en La Mojonera (Almería), en horario de 9:00…"
+  },
+  {
    "id": "https://www.aenverde.es/?p=119012",
    "titulo": "Nueva tecnología para aprovechar la fruta perdida en las explotaciones agrícolas",
    "fecha": "2026-12-03T16:54:01+00:00",
@@ -71,14 +79,6 @@
    "enlace": "https://www.aenverde.es/uno-de-cada-cuatro-jovenes-trabajadores-andaluces-se-dedica-a-la-agricultura/?utm_source=rss&utm_medium=rss&utm_campaign=uno-de-cada-cuatro-jovenes-trabajadores-andaluces-se-dedica-a-la-agricultura",
    "imagen": "imagenes/118956.png",
    "descripcion": "En comisión parlamentaria, el consejero Fernández-Pacheco ha explicado que la Comunidad Autónoma andaluza parte ya de un escenario más favorable que la media de Europa, ya que el 24% de los autónomos dedicados a la agricultura en esta región tiene menos de 40 años. Frente a esta cifra, la media de España no alcanza el…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=118944",
-   "titulo": "Los cultivos de invernadero a finales de noviembre",
-   "fecha": "2026-12-02T17:21:47+00:00",
-   "enlace": "https://www.aenverde.es/estado-fenologico-cultivos-de-invernadero-en-andalucia/?utm_source=rss&utm_medium=rss&utm_campaign=estado-fenologico-cultivos-de-invernadero-en-andalucia",
-   "imagen": "imagenes/118944.jpg",
-   "descripcion": "El Servicio de Información Agraria y Pesquera ha publicado el estado fenológico de los cultivos de invernadero en Andalucía durante la semana del 23 al 29 de noviembre. Los invernaderos del Poniente almeriense, el Campo de Níjar y la Costa de Levante afrontan diciembre con el grueso de las hortalizas de ciclo largo en plena…"
   }
  ]
 }
