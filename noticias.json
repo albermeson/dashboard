@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "https://www.aenverde.es/?p=119518",
+   "titulo": "El año 2026 en la exportación hortofrutícola",
+   "fecha": "2026-12-29T08:52:49+00:00",
+   "enlace": "https://www.aenverde.es/2026-exportacion-hortofruticola-frutas-y-hortalizas/?utm_source=rss&utm_medium=rss&utm_campaign=2026-exportacion-hortofruticola-frutas-y-hortalizas",
+   "imagen": "imagenes/119518.png",
+   "descripcion": "El incremento de los costes de producción, la competencia de países terceros, especialmente Marruecos, y la falta de productos fitosanitarios, así como la reforma de la PAC, han marcado la actividad del sector productor y exportador de frutas y hortalizas durante 2026, un año que concluirá, según las estimaciones de FEPEX basadas en los datos…"
+  },
+  {
    "id": "https://www.aenverde.es/?p=119486",
    "titulo": "Hortyfruta activa la Extensión de Norma para pepino",
    "fecha": "2026-12-28T12:20:53+00:00",
@@ -71,14 +79,6 @@
    "enlace": "https://www.aenverde.es/cultivos-de-invernadero-en-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=cultivos-de-invernadero-en-diciembre",
    "imagen": "imagenes/119468.jpg",
    "descripcion": "El Servicio de Información Agraria y Pesquera de la Junta de Andalucía ha publicado su último informe sobre el estado de los cultivos de invernadero. El frío ha reducido la producción de tomate en Bajo Andarax-Campo de Tabernas y el Trips parvispinus sigue presente en los pimientos del Poniente almeriense y el Campo de Níjar.…"
-  },
-  {
-   "id": "https://www.aenverde.es/?p=119464",
-   "titulo": "La UE eleva su superávit agroalimentario hasta los 46.200 millones de euros",
-   "fecha": "2026-12-23T12:52:12+00:00",
-   "enlace": "https://www.aenverde.es/46-200-millones-de-euros-balance-agroalimentario-union-europea/?utm_source=rss&utm_medium=rss&utm_campaign=46-200-millones-de-euros-balance-agroalimentario-union-europea",
-   "imagen": "imagenes/119464.jpg",
-   "descripcion": "El comercio agroalimentario de la Unión Europea mantiene su saldo positivo en 2026, aunque con diferencias significativas entre sectores. Según el último informe de seguimiento comercial publicado por la Comisión Europea, el superávit agroalimentario comunitario alcanzó los 46.180 millones de euros entre enero y octubre, lo que supone un incremento de 4.675 millones respecto al…"
   }
  ]
 }
